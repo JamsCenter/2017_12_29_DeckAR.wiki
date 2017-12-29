@@ -1,0 +1,1 @@
+- I removed IOs and Mac Plugin from Vuforia folder because they are too heavy for GitHubServer
