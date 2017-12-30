@@ -1,12 +1,13 @@
 # AR Deck
+[![](https://github.com/JamsCenter/2017_12_29_DeckAR/blob/master/WebRef/Screenshot/ScreenShot1.PNG?raw=true)](#)
  [Alpha Application](https://play.google.com/apps/testing/com.jamscenter.ardeck) - [Code](https://github.com/JamsCenter/2017_12_29_DeckAR) - [Step by Step](StepByStep)
+_Please support the official release : [Playing Arts](https://playingarts.com/en)_
 
 # Need
 - [Unity 2017.3](https://unity3d.com/fr/unity/whats-new/unity-2017.3.0)
 - [Vuforia Sample/SDK](https://assetstore.unity.com/packages/templates/packs/vuforia-core-samples-99026)
 - [Vuforia Database](https://developer.vuforia.com/targetmanager/project/checkDeviceProjectsCreated?dataRequestedForUserId=)
 - [Vuforia Key License](https://developer.vuforia.com/partner/unity/uif/AddLicense)      
-_JamsCenter,ARDECK: 'AXKQLrf/////AAAAmYZ8h6gPC08Bu5cuk7CsgAwbobf3vljgSI+2eEtrQF3WZkoo1iVR3ZgSQyjwrXtTSyrn3MA9WUsMoG5BBw/gtAYcUnfrLaljlVdapLVvkVacm5Pi4usGE6pb33NIkfz5v2Owynmi/1xEJ01IGRsjvDzhjHgA/V6J0/gqFf47dMCNIA9mDE8RMCu7cYuk1t6AP9QTFm75+ufsIpIrZb47cESAj98ywwb/WuM7UBHaPJ3KHWhKiTAb/sG5lt2D7GovrpEREgKuQp2tq6V8GW3xSaxsBBkQ/oHlyuGI/YkCaCGZBHCyiUmUlsvb7yEHdtm3cHwiq2JkKekNVW/qeA7LA68smV2k/xHDFJwi/iiYZOnf'_
 
 
 ## Vuforia
