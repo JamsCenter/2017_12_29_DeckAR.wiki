@@ -18,4 +18,4 @@ _Please support the official release : [Playing Arts](https://playingarts.com/en
 ## Playing Arts
 _You can buy the Deck here: https://playingarts.com/en/one_
 [![](http://img.youtube.com/vi/-sEv88cS0S0/maxresdefault.jpg)](https://youtu.be/-sEv88cS0S0)
-Find illustration here: 
+Find illustration here, edition: [Zero](https://playingarts.com/en/zero), [One](https://playingarts.com/en/one), [Two](https://playingarts.com/en/two), [Three](https://playingarts.com/en/three), [Special](https://playingarts.com/en/special) 
